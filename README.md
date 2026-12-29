@@ -8,7 +8,9 @@ Oyunun sonu yok, istediğin kadar sürer. En büyük hedef, 81 ilin belediyesini
 
 ## Nasıl oynanır?
 
-`Makam.html` dosyasını indirip çift tıkla. Kurulum yok, bütün oyun bu tek dosyanın içinde.
+Tarayıcıda aç: **https://yusufcins.github.io/makam/**
+
+Kurulum yok. İstersen `index.html` dosyasını indirip çift tıklayarak da oynayabilirsin, bütün oyun bu tek dosyanın içinde.
 
 - Kayıtlar tarayıcında tutulur. Başka bir bilgisayara geçerken **Kayıtlar** ekranındaki kodu kopyalayıp orada yapıştır.
 - Bilgisayar ekranı için tasarlandı, gerçek bir telefonda denenmedi.
@@ -58,25 +60,6 @@ Oyunun sonu yok, istediğin kadar sürer. En büyük hedef, 81 ilin belediyesini
 | Esc | Geri |
 
 Haritada önce ile, sonra ilçeye tıkla. Tekerlekle yakınlaş, sürükleyerek gez.
-
-## Geliştirmek için
-
-Oyun düz HTML, CSS ve JavaScript ile yazıldı. Bağımlılığı yok, `index.html` dosyasını açman yeterli. Aşağıdaki komutlar için Node.js, `.sh` dosyaları için ayrıca Bash gerekir.
-
-```sh
-node tek-dosya.js                 # her şeyi Makam.html içinde toplar
-node tek-dosya.js sarki.mp3 0.3   # aynısı, şarkıyı %30 sesle gömer
-bash testler/hepsi.sh             # bütün testler
-```
-
-| Dosya | İçinde ne var? |
-|---|---|
-| `veri2024.js`, `harita.js` | Seçim sonuçları, nüfus ve sınırlar |
-| `veri.js`, `veri-ek.js` | Olaylar, odaklar, kararlar, yasalar, başarımlar |
-| `oyun.js`, `siyaset.js`, `derinlik.js` | Oyunun kuralları, ekrandan bağımsız çalışır |
-| `cizim.js`, `simge.js`, `ses.js` | Harita, amblem ve portre çizimi, ses |
-| `arayuz.js`, `atolye.js`, `menu.js`, `stil.css` | Ekranlar ve görünüm |
-| `veri-kaynak/` | Ham veriyi `veri2024.js` dosyasına çeviren betikler |
 
 ## Kaynaklar
 
