@@ -1,10 +1,14 @@
 # Makam
 
-Tarayıcıda oynanan bir siyaset ve strateji oyunu. 31 Mart 2024 yerel seçiminin ertesi günü yeni bir parti kuruyorsun: ekibini topluyor, il il teşkilatlanıyor, aday çıkarıyor ve belediyeleri tek tek kazanmaya çalışıyorsun.
+Tarayıcıda oynanan, Türkiye'de geçen iki siyaset ve strateji oyunu. Menüden hangisini oynayacağını seçersin, kayıtları ayrıdır.
 
-Oyunun sonu yok, istediğin kadar sürer. En büyük hedef, 81 ilin belediyesini aynı anda elinde tutmak.
+- **Belediye:** 1 Nisan 2024, yerel seçimin ertesi günü. Yeni bir parti kurar, il il teşkilatlanır, belediyeleri tek tek kazanmaya çalışırsın.
+- **Cumhurbaşkanlığı:** 29 Mayıs 2023, seçimin ertesi günü. Kabineyi kurar, ekonomiyi, Meclisi, dış ilişkileri ve krizleri yönetir, beş yılda bir sandığa gidersin.
 
-![Bütün illerin kazanıldığı bir oyunun haritası](81-il.jpg)
+İki oyunun da sonu yok. En büyük hedefleri 81 il: birinde bütün il belediyelerini almak, ötekinde bütün illerde birinci çıkmak.
+
+![Belediye oyununda bütün illerin kazanıldığı harita](81-il.jpg)
+![Cumhurbaşkanlığı oyununun ana ekranı](cumhurbaskanligi.png)
 
 ## Nasıl oynanır?
 
@@ -18,31 +22,42 @@ Kurulum yok. İstersen `index.html` dosyasını indirip çift tıklayarak da oyn
 
 ### İlk oyun için
 
-1. Haritanın üstündeki sarı çipi izle, sıradaki en yararlı işi söyler.
-2. Önce bir Teşkilat Başkanı bul.
-3. En az 41 ilde teşkilat kur, seçime girmenin şartı bu.
-4. Seçime bir yıl kala "Yakın yarışlar" listesindeki yerlere aday ve kampanya ver. Az yere yüklenmek, her yere dağılmaktan iyidir.
+Haritanın üstündeki sarı çipi izle, iki oyunda da sıradaki en yararlı işi söyler.
+
+- **Belediye:** Önce bir Teşkilat Başkanı bul, sonra en az 41 ilde teşkilat kur. Seçime girmenin şartı bu.
+- **Cumhurbaşkanlığı:** Önce kabineyi kur, yol haritasından bir adım seç, halka üç söz ver. Faiz enflasyonun çok altındaysa fiyatlar koşar, Ekonomi bölümüne erken bak.
 
 ## Neler var?
 
-- **Gerçek harita ve veri:** 81 il, 973 ilçe, gerçek sınırlar ve 31 Mart 2024 sonuçları.
-- **Parti:** 48 amblem, 10 kurucu ilke, 36 odaklı bir odak ağacı, dört kanat, kurultaylar.
-- **İnsanlar:** Genel başkanın, adayların ve belediye başkanlarının yüzü, saçı, sakalı, gözlüğü ve kıyafeti parça parça değiştirilebilir.
-- **Saha:** Mitingler, il gündemleri, seçim otobüsleri, araştırma masası, televizyon tartışmaları.
-- **Belediye:** Dört hizmet, simge projeler, ücretler ve 5×5'lik şehir planı.
-- **Siyaset:** Rakiplerle ilişkiler, seçmen açılımı, transferler, ittifaklar, Meclis ve yasalar.
-- **Uzun oyun:** 12 meydan okuma, 38 başarım, 4 farklı başlangıç, 5 ek kural.
+**İki oyunda da**
+- 81 il, 973 ilçe, gerçek sınırlar ve gerçek seçim sonuçları.
+- Karakter atölyesi: kadın ve erkek için ayrı saç, kıyafet, sakal ya da makyaj, 10'ar hazır tip, yüz ince ayarı.
+- Dört zorluk, ek kurallar, 12'şer meydan okuma, başarımlar, seçim gecesi ve ertesi günün gazetesi.
+
+**Belediye**
+- 48 amblemli parti kuruluşu, 36 odaklı odak ağacı, kanatlar ve kurultaylar.
+- Mitingler, seçim otobüsleri, araştırma masası, televizyon tartışması.
+- Belediye hizmetleri, simge projeler, 5×5'lik şehir planı, Meclis ve yasalar.
+
+**Cumhurbaşkanlığı**
+- 17 bakanlık, 68 program, kabine masası, bakan adayları.
+- Faiz, dolar, enflasyon, işsizlik, vergi, bütçe ve ücret zamları.
+- 600 sandalyeli Meclis, 26 yasa, kararname, pazarlık, ittifaklar, anayasa değişikliği.
+- 18 ülke ve birlikle 31 anlaşma, 12 büyük proje, her ile sekiz tür yatırım, deprem konutları.
+- 53 olay, 9 kriz, basın toplantısı, iki turlu seçim, iki dönem kuralı ve halef seçimi.
 
 ## Zorluklar
 
-| Zorluk | Nasıl? |
-|---|---|
-| Kolay | Seçmen sana sıcak bakar, işler ucuzdur. |
-| Normal | Dikkatli oynayan büyür. |
-| Zor | Her belediye için ter dökersin. |
-| Hardcore | Seçmen soğuk, her şey pahalı, rakipler acımasız. Tek kayıt vardır ve partin kapanabilir. |
+Kolay, Normal, Zor ve Hardcore. Hardcore'da tek kayıt vardır ve kaybetmek oyunu bitirebilir.
 
-81 il hedefini bilgisayara da denettik. Kolay, Normal ve Zor'da 12'şer denemenin hepsi başardı. Hardcore'da 48 denemenin hiçbiri başaramadı, en iyisi 78 ilde kaldı.
+81 il hedefini bilgisayara da denettik:
+
+| Zorluk | Belediye | Cumhurbaşkanlığı |
+|---|---|---|
+| Kolay | 12 denemede 12 | 12 denemede 12 |
+| Normal | 12 denemede 12 | 12 denemede 12 |
+| Zor | 12 denemede 12 | 12 denemede 10 |
+| Hardcore | 48 denemede 0, en iyi 78 il | 48 denemede 0, en iyi 69 il |
 
 ## Kısayollar
 
@@ -51,19 +66,20 @@ Kurulum yok. İstersen `index.html` dosyasını indirip çift tıklayarak da oyn
 | Boşluk | Durdur, başlat |
 | 1-5 | Oyun hızı |
 | Q | Yan paneli aç, kapat |
-| O | Odak ağacı |
+| O | Odak ağacı, yol haritası |
 | K | Karne |
-| R | Makam odası |
+| R | Makam odası (belediye) |
+| B | Kabine masası (cumhurbaşkanlığı) |
 | M | Sıradaki harita görünümü |
 | H | Bütün ülkeyi göster |
 | + ve − | Yakınlaş, uzaklaş |
 | Esc | Geri |
 
-Haritada önce ile, sonra ilçeye tıkla. Tekerlekle yakınlaş, sürükleyerek gez.
+Haritada ile tıkla, belediye oyununda bir daha tıklayınca ilçe seçilir. Tekerlekle yakınlaş, sürükleyerek gez.
 
 ## Kaynaklar
 
-- **Oylar:** Yüksek Seçim Kurulu Açık Veri Portalı, 31 Mart 2024
+- **Oylar:** Yüksek Seçim Kurulu Açık Veri Portalı, 14 ve 28 Mayıs 2023 (yurt içi sandıklar), 31 Mart 2024
 - **Nüfus:** TÜİK 2025, turkiyeapi.dev üzerinden
 - **İl ve ilçe sınırları:** HDX COD-AB Türkiye
 - **Göller:** Natural Earth
@@ -72,4 +88,4 @@ Haritada önce ile, sonra ilçeye tıkla. Tekerlekle yakınlaş, sürükleyerek 
 
 ## Kurgu uyarısı
 
-1 Nisan 2024'ten sonraki her şey kurgudur. Kişiler, olaylar, yasalar ve partilerin oyundaki davranışları uydurmadır, gerçek partilerin görüşlerini yansıtmaz.
+Başlangıç gününden sonraki her şey kurgudur. Cumhurbaşkanları, bakanlar, rakipler, olaylar, yasalar ve partilerin oyundaki davranışları uydurmadır, gerçek partilerin görüşlerini yansıtmaz.
