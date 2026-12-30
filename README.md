@@ -17,8 +17,8 @@ Tarayıcıda aç: **https://yusufcins.github.io/makam/**
 Kurulum yok. İstersen `index.html` dosyasını indirip çift tıklayarak da oynayabilirsin, bütün oyun bu tek dosyanın içinde.
 
 - Kayıtlar tarayıcında tutulur. Başka bir bilgisayara geçerken **Kayıtlar** ekranındaki kodu kopyalayıp orada yapıştır.
-- Bilgisayar ekranı için tasarlandı, gerçek bir telefonda denenmedi.
-- İnternet yalnızca yazı tiplerini yüklemek için kullanılır. Bağlantı yoksa oyun bilgisayarındaki yazı tipleriyle açılır.
+- Telefonda da oynanır. Yatayda harita ortada, panel sağda durur; dikeyde panel alttan açılır. Android'de menüdeki **Tam ekran** düğmesi adres çubuğunu gizler, iPhone'da sayfayı ana ekrana ekle.
+- İnternet gerekmez. Dosyayı indirdikten sonra oyun çevrim dışı da çalışır.
 
 ### İlk oyun için
 
